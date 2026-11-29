@@ -1,4 +1,4 @@
-# Cloudflare Python API library
+# Cloudflare Python API library 2026
 
 <!-- prettier-ignore -->
 [![PyPI version](https://img.shields.io/pypi/v/cloudflare.svg?label=pypi%20(stable))](https://pypi.org/project/cloudflare/)
